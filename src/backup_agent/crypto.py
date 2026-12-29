@@ -70,7 +70,7 @@ def load_key_file(key_path: Path, *, enforce_posix_mode: bool = True) -> bytes:
 
     if len(key) != KEY_SIZE_BYTES:
         raise CryptoError(
-            f"Invalid key length ({len(key)} bytes); expected {KEY_SIZE_BYTES} bytes for AES-256-GCM"
+            f"Invalid key length ({len(key)} B); expected {KEY_SIZE_BYTES} B for AES-256-GCM"
         )
     return key
 
