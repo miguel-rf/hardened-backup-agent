@@ -1,7 +1,16 @@
 .env
+.venv/
 venv/
 __pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 *.enc
 *.key
 *.tar.gz
 data_to_backup/
+restored_data/
+dist/
+build/
+*.egg-info/
